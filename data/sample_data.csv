@@ -1,0 +1,16 @@
+CustomerID,Name,Age,Email,Country,PurchaseAmount,Date
+1,Alice Johnson,29,alice@example.com,USA,250.00,2024-01-15
+2,bob smith,34,bob@example.com,usa,180.50,2024-01-16
+3,Alice Johnson,29,alice@example.com,USA,250.00,2024-01-15
+4,Carol White,,carol@example.com,UK,320.75,2024-01-17
+5,David Brown,45,davidATexample.com,Canada,,2024-01-18
+6,EVA GREEN,28,eva@example.com,FRANCE,410.00,2024-01-19
+7,Frank Miller,,-,Germany,95.00,2024-01-20
+8,Grace Lee,31,grace@example.com,uk,530.20,2024-01-21
+9,Henry Adams,999,henry@example.com,Australia,210.00,2024-01-22
+10,Isla Turner,26,isla@example.com,USA,175.00,2024-01-23
+11,,38,unknown@example.com,Canada,300.00,2024-01-24
+12,Jack Brown,41,jack@example.com,USA,,2024-01-25
+13,bob smith,34,bob@example.com,USA,180.50,2024-01-16
+14,Karen Hill,52,karen@example.com,UK,620.00,2024-01-26
+15,Leo King,29,leo@example.com,France,88.00,2024-01-27
